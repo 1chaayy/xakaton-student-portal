@@ -1,0 +1,17 @@
+# Frontend
+xakaton-project/node_modules/
+xakaton-project/build/
+xakaton-project/.env.local
+xakaton-project/.env.development.local
+xakaton-project/.env.test.local
+xakaton-project/.env.production.local
+
+# Backend
+starter/target/
+starter/.idea/
+# IDE / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
